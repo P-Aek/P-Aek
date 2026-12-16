@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 315" width="840" height="315" role="img" aria-label="How I Work - Engineering Process">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111520" />
+      <stop offset="100%" stop-color="#171B2A" />
+    </linearGradient>
+
+    <linearGradient id="quoteBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#56CCF2" />
+      <stop offset="55%" stop-color="#FFBE98" />
+      <stop offset="100%" stop-color="#F28FB0" />
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
+    }
+    .dot-pulse {
+      animation: dotGlow 2.4s ease-in-out infinite;
+    }
+    @keyframes dotGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    /* Sequential 8s cycle: soft sky-cyan & warm peach highlight */
+    .step-card-1 { animation: cardActiveCyan 8s ease-in-out 0s infinite; }
+    .step-card-2 { animation: cardActivePeach 8s ease-in-out 2s infinite; }
+    .step-card-3 { animation: cardActiveRose 8s ease-in-out 4s infinite; }
+    .step-card-4 { animation: cardActiveCyan 8s ease-in-out 6s infinite; }
+
+    @keyframes cardActiveCyan {
+      0%, 4%    { stroke: #263047; fill: #161C2B; }
+      8%, 22%   { stroke: #56CCF2; fill: #19253A; }
+      28%, 100% { stroke: #263047; fill: #161C2B; }
+    }
+    @keyframes cardActivePeach {
+      0%, 4%    { stroke: #263047; fill: #161C2B; }
+      8%, 22%   { stroke: #FFBE98; fill: #23212E; }
+      28%, 100% { stroke: #263047; fill: #161C2B; }
+    }
+    @keyframes cardActiveRose {
+      0%, 4%    { stroke: #263047; fill: #161C2B; }
+      8%, 22%   { stroke: #F28FB0; fill: #241D2F; }
+      28%, 100% { stroke: #263047; fill: #161C2B; }
+    }
+
+    .badge-1 { animation: badgeCyan 8s ease-in-out 0s infinite; }
+    .badge-2 { animation: badgePeach 8s ease-in-out 2s infinite; }
+    .badge-3 { animation: badgeRose 8s ease-in-out 4s infinite; }
+    .badge-4 { animation: badgeCyan 8s ease-in-out 6s infinite; }
+
+    @keyframes badgeCyan {
+      0%, 4%    { fill: #1F273B; stroke: #2F3B57; }
+      8%, 22%   { fill: #56CCF2; stroke: #8BE0FA; }
+      28%, 100% { fill: #1F273B; stroke: #2F3B57; }
+    }
+    @keyframes badgePeach {
+      0%, 4%    { fill: #1F273B; stroke: #2F3B57; }
+      8%, 22%   { fill: #FFBE98; stroke: #FFD8C2; }
+      28%, 100% { fill: #1F273B; stroke: #2F3B57; }
+    }
+    @keyframes badgeRose {
+      0%, 4%    { fill: #1F273B; stroke: #2F3B57; }
+      8%, 22%   { fill: #F28FB0; stroke: #F8B6CC; }
+      28%, 100% { fill: #1F273B; stroke: #2F3B57; }
+    }
+
+    .badge-txt-1 { animation: txtActive 8s ease-in-out 0s infinite; }
+    .badge-txt-2 { animation: txtActive 8s ease-in-out 2s infinite; }
+    .badge-txt-3 { animation: txtActive 8s ease-in-out 4s infinite; }
+    .badge-txt-4 { animation: txtActive 8s ease-in-out 6s infinite; }
+
+    @keyframes txtActive {
+      0%, 4%    { fill: #9BA7BE; }
+      8%, 22%   { fill: #111520; }
+      28%, 100% { fill: #9BA7BE; }
+    }
+
+    .signal-line {
+      stroke-dasharray: 48 660;
+      animation: travel 8s linear infinite;
+    }
+    @keyframes travel {
+      from { stroke-dashoffset: 708; }
+      to   { stroke-dashoffset: 0; }
+    }
+  ]]></style>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="838" height="313" rx="14" fill="url(#cardBg)" stroke="#252D42" stroke-width="1.2" />
+
+  <!-- Section Header -->
+  <circle class="dot-pulse" cx="34" cy="28" r="4" fill="#56CCF2" />
+  <text x="46" y="32" class="font-sans" font-size="14" font-weight="600" fill="#F4F6FA">How I Work</text>
+  <text x="34" y="49" class="font-mono" font-size="11" fill="#8C99B3">From clear system boundaries to verified production code</text>
+
+  <!-- Editorial Quote Block -->
+  <rect x="32" y="68" width="3.5" height="62" rx="2" fill="url(#quoteBar)" />
+  <text x="50" y="92" class="font-sans" font-size="17" font-weight="600" fill="#F4F6FA">
+    I design systems that stay simple under load,
+  </text>
+  <text x="50" y="118" class="font-sans" font-size="17" font-weight="600" fill="#9BA7BE">
+    and pair <tspan fill="#56CCF2">clean backend architecture</tspan> with <tspan fill="#FFBE98">agentic automation</tspan>.
+  </text>
+
+  <!-- Horizontal Connector Line Behind Steps -->
+  <line x1="90" y1="196" x2="750" y2="196" stroke="#252E44" stroke-width="1.5" />
+  <line class="signal-line" x1="90" y1="196" x2="750" y2="196" stroke="#FFBE98" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Step 1: Architect -->
+  <g transform="translate(32, 160)">
+    <rect class="step-card-1" width="182" height="128" rx="11" fill="#161C2B" stroke="#263047" stroke-width="1.3" />
+    <rect class="badge-1" x="14" y="14" width="30" height="24" rx="6" fill="#1F273B" stroke="#2F3B57" stroke-width="1" />
+    <text class="font-mono badge-txt-1" x="29" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#9BA7BE">01</text>
+    <text x="54" y="31" class="font-sans" font-size="14" font-weight="600" fill="#F4F6FA">Architect</text>
+    <text x="14" y="64" class="font-sans" font-size="11.5" fill="#9BA7BE">Model data schemas,</text>
+    <text x="14" y="81" class="font-sans" font-size="11.5" fill="#9BA7BE">API contracts, and</text>
+    <text x="14" y="98" class="font-sans" font-size="11.5" fill="#9BA7BE">failure boundaries first.</text>
+    <text x="14" y="117" class="font-mono" font-size="9.5" fill="#56CCF2" opacity="0.9">SPECS · ERD · API</text>
+  </g>
+
+  <!-- Step 2: Build -->
+  <g transform="translate(230, 160)">
+    <rect class="step-card-2" width="182" height="128" rx="11" fill="#161C2B" stroke="#263047" stroke-width="1.3" />
+    <rect class="badge-2" x="14" y="14" width="30" height="24" rx="6" fill="#1F273B" stroke="#2F3B57" stroke-width="1" />
+    <text class="font-mono badge-txt-2" x="29" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#9BA7BE">02</text>
+    <text x="54" y="31" class="font-sans" font-size="14" font-weight="600" fill="#F4F6FA">Build</text>
+    <text x="14" y="64" class="font-sans" font-size="11.5" fill="#9BA7BE">Write idiomatic Go &amp;</text>
+    <text x="14" y="81" class="font-sans" font-size="11.5" fill="#9BA7BE">Python in small, clean,</text>
+    <text x="14" y="98" class="font-sans" font-size="11.5" fill="#9BA7BE">maintainable slices.</text>
+    <text x="14" y="117" class="font-mono" font-size="9.5" fill="#FFBE98" opacity="0.9">GO · PYTHON · SQL</text>
+  </g>
+
+  <!-- Step 3: Verify -->
+  <g transform="translate(428, 160)">
+    <rect class="step-card-3" width="182" height="128" rx="11" fill="#161C2B" stroke="#263047" stroke-width="1.3" />
+    <rect class="badge-3" x="14" y="14" width="30" height="24" rx="6" fill="#1F273B" stroke="#2F3B57" stroke-width="1" />
+    <text class="font-mono badge-txt-3" x="29" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#9BA7BE">03</text>
+    <text x="54" y="31" class="font-sans" font-size="14" font-weight="600" fill="#F4F6FA">Verify</text>
+    <text x="14" y="64" class="font-sans" font-size="11.5" fill="#9BA7BE">Test edge cases, check</text>
+    <text x="14" y="81" class="font-sans" font-size="11.5" fill="#9BA7BE">concurrency safety,</text>
+    <text x="14" y="98" class="font-sans" font-size="11.5" fill="#9BA7BE">and validate live paths.</text>
+    <text x="14" y="117" class="font-mono" font-size="9.5" fill="#F28FB0" opacity="0.9">TDD · CI · AUDIT</text>
+  </g>
+
+  <!-- Step 4: Scale -->
+  <g transform="translate(626, 160)">
+    <rect class="step-card-4" width="182" height="128" rx="11" fill="#161C2B" stroke="#263047" stroke-width="1.3" />
+    <rect class="badge-4" x="14" y="14" width="30" height="24" rx="6" fill="#1F273B" stroke="#2F3B57" stroke-width="1" />
+    <text class="font-mono badge-txt-4" x="29" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#9BA7BE">04</text>
+    <text x="54" y="31" class="font-sans" font-size="14" font-weight="600" fill="#F4F6FA">Scale</text>
+    <text x="14" y="64" class="font-sans" font-size="11.5" fill="#9BA7BE">Containerize services,</text>
+    <text x="14" y="81" class="font-sans" font-size="11.5" fill="#9BA7BE">automate pipelines, and</text>
+    <text x="14" y="98" class="font-sans" font-size="11.5" fill="#9BA7BE">keep ops observable.</text>
+    <text x="14" y="117" class="font-mono" font-size="9.5" fill="#56CCF2" opacity="0.9">DOCKER · AGENTS</text>
+  </g>
+</svg>

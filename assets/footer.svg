@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 62" width="840" height="62" role="img" aria-label="Footer Signal Bar">
+  <defs>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#56CCF2" />
+      <stop offset="50%" stop-color="#FFBE98" />
+      <stop offset="100%" stop-color="#F28FB0" />
+    </linearGradient>
+  </defs>
+  <style><![CDATA[
+    .font-mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .pulse-trace {
+      stroke-dasharray: 48 760;
+      animation: flow 6s linear infinite;
+    }
+    @keyframes flow {
+      from { stroke-dashoffset: 808; }
+      to   { stroke-dashoffset: 0; }
+    }
+    .blink { animation: b 2s ease-in-out infinite; }
+    @keyframes b { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  ]]></style>
+
+  <rect x="1" y="1" width="838" height="60" rx="12" fill="#111520" stroke="#252D42" stroke-width="1.1" />
+  <line x1="20" y1="14" x2="820" y2="14" stroke="#22293B" stroke-width="1" />
+  <line class="pulse-trace" x1="20" y1="14" x2="820" y2="14" stroke="url(#pulseGrad)" stroke-width="1.6" stroke-linecap="round" />
+
+  <circle class="blink" cx="30" cy="40" r="3.5" fill="#FFBE98" />
+  <text x="44" y="44" class="font-mono" font-size="11.5" fill="#9BA7BE">
+    OPEN FOR BACKEND &amp; AI COLLABORATIONS · <tspan fill="#F4F6FA">PEERAWAS MEEKAEW</tspan>
+  </text>
+  <text x="810" y="44" text-anchor="end" class="font-mono" font-size="11" fill="#56CCF2">EOF // 2026</text>
+</svg>

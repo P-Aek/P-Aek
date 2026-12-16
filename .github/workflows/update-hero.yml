@@ -1,0 +1,43 @@
+name: Sync GitHub Contributions to Hero SVG
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC (07:00 Bangkok time)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-hero:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync contribution graph into assets/hero.svg
+        env:
+          GH_USERNAME: P-Aek
+          # Optional: add a Personal Access Token (read:user) as secret CONTRIB_TOKEN
+          # to include private repository contributions as well.
+          CONTRIB_TOKEN: ${{ secrets.CONTRIB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_hero.py
+
+      - name: Commit updated hero.svg if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/hero.svg; then
+            git add assets/hero.svg
+            git commit -m "chore: sync GitHub contribution graph"
+            git push
+          else
+            echo "No contribution changes to commit."
+          fi

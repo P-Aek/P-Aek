@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 165" width="840" height="165" role="img" aria-label="Highlights and Engineering Focus Marquee">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111520" />
+      <stop offset="100%" stop-color="#161B29" />
+    </linearGradient>
+
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111520" stop-opacity="1" />
+      <stop offset="100%" stop-color="#111520" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161B29" stop-opacity="0" />
+      <stop offset="100%" stop-color="#161B29" stop-opacity="1" />
+    </linearGradient>
+
+    <clipPath id="trackClip">
+      <rect x="20" y="56" width="800" height="94" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
+    }
+    .marquee-track {
+      animation: scrollLeft 22s linear infinite;
+    }
+    @keyframes scrollLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1050px); }
+    }
+    .dot-pulse {
+      animation: dotGlow 2.4s ease-in-out infinite;
+    }
+    @keyframes dotGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  ]]></style>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="838" height="163" rx="14" fill="url(#cardBg)" stroke="#252D42" stroke-width="1.2" />
+
+  <!-- Section Header -->
+  <circle class="dot-pulse" cx="34" cy="27" r="4" fill="#FFBE98" />
+  <text x="46" y="31" class="font-sans" font-size="14" font-weight="600" fill="#F4F6FA">Highlights &amp; Stack</text>
+  <text x="34" y="48" class="font-mono" font-size="11" fill="#8C99B3">Core signals across backend services, databases, and AI workflows</text>
+
+  <!-- Live Badge -->
+  <text x="738" y="31" class="font-mono" font-size="10.5" fill="#56CCF2" opacity="0.88">SYS // ACTIVE</text>
+
+  <!-- Scrolling Marquee Track -->
+  <g clip-path="url(#trackClip)">
+    <g class="marquee-track">
+      <!-- SET 1 -->
+      <g transform="translate(24, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#56CCF2" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">Go &amp; Python</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Primary backend languages</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#56CCF2">APIs · Concurrency · AI</text>
+      </g>
+
+      <g transform="translate(234, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#FFBE98" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">14+ Repos</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Public projects &amp; experiments</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#FFBE98">Backend · Realtime · CLI</text>
+      </g>
+
+      <g transform="translate(444, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#F28FB0" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">Multi-Agent</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">AI orchestration &amp; tooling</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#F28FB0">Workflows · Automation</text>
+      </g>
+
+      <g transform="translate(654, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#56CCF2" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">PostgreSQL</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Schema &amp; query design</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#56CCF2">Relational · Indexing</text>
+      </g>
+
+      <g transform="translate(864, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#FFBE98" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">Docker</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Reproducible environments</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#FFBE98">Containers · Deploy</text>
+      </g>
+
+      <!-- SET 2 -->
+      <g transform="translate(1074, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#56CCF2" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">Go &amp; Python</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Primary backend languages</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#56CCF2">APIs · Concurrency · AI</text>
+      </g>
+
+      <g transform="translate(1284, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#FFBE98" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">14+ Repos</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Public projects &amp; experiments</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#FFBE98">Backend · Realtime · CLI</text>
+      </g>
+
+      <g transform="translate(1494, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#F28FB0" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">Multi-Agent</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">AI orchestration &amp; tooling</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#F28FB0">Workflows · Automation</text>
+      </g>
+
+      <g transform="translate(1704, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#56CCF2" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">PostgreSQL</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Schema &amp; query design</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#56CCF2">Relational · Indexing</text>
+      </g>
+
+      <g transform="translate(1914, 64)">
+        <rect width="196" height="78" rx="10" fill="#171D2C" stroke="#28324A" stroke-width="1" />
+        <path d="M 8 12 L 8 6 L 14 6" fill="none" stroke="#FFBE98" stroke-width="1.1" opacity="0.7" />
+        <text x="16" y="34" class="font-sans" font-size="22" font-weight="700" fill="#F4F6FA">Docker</text>
+        <text x="16" y="53" class="font-sans" font-size="11.5" fill="#9BA7BE">Reproducible environments</text>
+        <text x="16" y="68" class="font-mono" font-size="10" fill="#FFBE98">Containers · Deploy</text>
+      </g>
+    </g>
+
+    <!-- Soft Edge Fades -->
+    <rect x="20" y="56" width="52" height="94" fill="url(#fadeLeft)" />
+    <rect x="768" y="56" width="52" height="94" fill="url(#fadeRight)" />
+  </g>
+</svg>

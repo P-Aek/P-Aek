@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" width="840" height="54" role="img" aria-label="Selected Work Header">
+  <style><![CDATA[
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
+    }
+    .dot-pulse {
+      animation: dotGlow 2.4s ease-in-out infinite;
+    }
+    @keyframes dotGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  ]]></style>
+
+  <circle class="dot-pulse" cx="14" cy="18" r="4" fill="#F28FB0" />
+  <text x="26" y="22" class="font-sans" font-size="14.5" font-weight="600" fill="#F4F6FA">Selected Work</text>
+  <text x="14" y="42" class="font-mono" font-size="11" fill="#8C99B3">Backend systems, APIs, and CLI tools — click any card to inspect the repository</text>
+  <line x1="14" y1="52" x2="826" y2="52" stroke="#22293B" stroke-width="1" />
+</svg>
